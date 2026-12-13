@@ -19,4 +19,4 @@ Text: the PDF text layer as published, not corrected. For anything that matters,
 Licence: CC0 for Lexifina's work (layout, commit messages). Judicial opinions of the Republic of Liberia are
 official public records; the Judiciary publishes them for free public access.
 
-433 decisions.
+854 decisions.
